@@ -1,0 +1,5 @@
+Attendance Rule: Exam me baithne ke liye minimum 75% attendance compulsory hai.
+Exam Fee Rule: Semester exam ke liye 420 Rs. fee dena hoga aur 5th May tak submit karna hoga.
+Library Rule: Ek student ek baar me maximum 3 books 14 din ke liye issue kar sakta hai.
+Hostel Rule: Hostel ka gate raat ke 9:00 PM par band ho jata hai.
+Scholarship Rule: Scholarship form bharne ki last date 15th November hai.
